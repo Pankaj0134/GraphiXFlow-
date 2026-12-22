@@ -24,7 +24,7 @@ export default function Contact() {
           </p>
           <div className="mt-10 flex flex-col gap-3">
             {[
-              { href: 'https://wa.me/918949297382', icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8FF00" strokeWidth="1.5"><path d="M3 21l1.65-3.8a9 9 0 113.4 2.9L3 21" /></svg>, label: 'WHATSAPP', val: '+91 89492 97382', action: 'Chat now →' },
+              { href: 'https://wa.me/919034950134', icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8FF00" strokeWidth="1.5"><path d="M3 21l1.65-3.8a9 9 0 113.4 2.9L3 21" /></svg>, label: 'WHATSAPP', val: '+91 90349 50134', action: 'Chat now →' },
               { href: 'mailto:graphixflow0134@gmail.com', icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8FF00" strokeWidth="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>, label: 'EMAIL', val: 'graphixflow0134@gmail.com', action: 'Send →' },
             ].map(link => (
               <a

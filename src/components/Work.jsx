@@ -20,8 +20,6 @@ const videoByCat = {
     'web.mp4',
     'king colddrink.mp4',
   ],
-  'Brand Flim': [
-    '1st yr.mp4',  ],
 };
 
 
@@ -29,9 +27,8 @@ const baseProjects = [
   { cat: 'clinic', tag: 'Clinic', title: 'informational reel', type: 'Video Edit ' },
   { cat: 'cafe', tag: 'Cafe', title: 'Cinematic Reel', type: 'Video Edit + Shoot' },
   { cat: 'real-estate', tag: 'Real Estate', title: 'Aurelia Heights — Cinematic Walkthrough', type: 'Video Edit ' },
-  { cat: 'product', tag: 'Product', title: ' CGI Launch', type: 'CGI + Motion Design' },
   { cat: 'clinic', tag: 'Clinic', title: 'Social Reel', type: 'Short-Form Video' },
-  { cat: 'Brand Flim', tag: 'Brand Flim', title: ' Brand Film', type: 'Video Edit + Shoot' },
+
 ];
 
 // यहां असली fix है — हर video को अपना अलग project entry बना दो

@@ -37,7 +37,7 @@ export default function Navbar() {
       </ul>
 
       <button
-        onClick={() => window.open('https://wa.me/918949297382', '_blank')}
+        onClick={() => window.open('https://wa.me/919034950134', '_blank')}
         className="group border border-borderc text-[#F0F0F0] px-5 py-2.5 rounded-full text-[13px] flex items-center gap-2 transition-all duration-300 hover:border-lime hover:text-lime hover:shadow-[0_0_25px_rgba(200,255,0,0.25)]"
         style={{ cursor: 'none' }}
       >
